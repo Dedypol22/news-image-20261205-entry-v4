@@ -1,6 +1,6 @@
-![make.fun news-image-20261205](https://make.fun/badge/news-image-20261205.svg)
-![rank](https://make.fun/badge/news-image-20261205/Dedypol22/news-image-20261205-entry-v4/rank.svg)
-![reward](https://make.fun/badge/news-image-20261205/Dedypol22/news-image-20261205-entry-v4/reward.svg)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/Dedypol22/news-image-20261205-entry-v4/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/Dedypol22/news-image-20261205-entry-v4/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 # Saturday 5 December 2026 — The World in One Day (29 Dated Stories)
 
